@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-consob-holdings",
+  "version": "0.1.0",
+  "description": "Consob relevant shareholdings (partecipazioni rilevanti) of Italian listed issuers.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-consob-holdings": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "consob-holdings"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-consob-holdings.git"
+  },
+  "mcpName": "io.github.pipeworx-io/consob-holdings",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "consob-holdings",
+    "gatewaySlug": "consob-holdings",
+    "sourceHash": "v1-a9dde95f93a8f78cd8f3531006c770ca835d0d0ff719a5044a57801c6ad315a7",
+    "sourceCommit": "6d89755506029d5e3ce1d332787b26c7db18a843"
+  }
+}
